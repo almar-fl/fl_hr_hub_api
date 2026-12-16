@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HRHub.Api/HRHub.Api.csproj" />
+    <Project Path="src/HRHub.Domain/HRHub.Domain.csproj" />
+    <Project Path="src/HRHub.Infrastructure/HRHub.Infrastructure.csproj" />
+  </Folder>
+</Solution>
