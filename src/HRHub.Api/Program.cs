@@ -69,7 +69,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI(options =>
     {
-        options.SwaggerEndpoint("/swagger/v1/swagger.json", "HR Hub API v1");
+        options.SwaggerEndpoint("v1/swagger.json", "HR Hub API v1");
     });
 }
 
